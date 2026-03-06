@@ -26,14 +26,12 @@ O objetivo do projeto é demonstrar a integração entre **frontend, backend e I
 ---
 
 # 📂 Estrutura do Projeto
-chatbot-streamlit-openai
-│
-├── src
+
+chatbot-streamlit-openai/
+├── src/
 │   └── main.py
-│
 ├── requirements.txt
 └── README.md
-
 ---
 
 # ⚙️ Instalação
