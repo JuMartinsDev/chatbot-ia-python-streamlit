@@ -130,5 +130,3 @@ Este projeto demonstra na prática:
 * Criar botão para limpar histórico
 * Implementar memória de conversa mais avançada
 
-Se você quiser, posso te **criar também o `requirements.txt` pronto** para acompanhar esse README, assim o repositório já fica 100% pronto para subir. Quer que eu faça?
-```
